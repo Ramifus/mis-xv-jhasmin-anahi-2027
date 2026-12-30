@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+
+/* Para el nombre */
+.font-great-vibes {
+  font-family: 'Great Vibes', cursive !important;
+}
+
+/* Para mis XV años */
+.font-crimson {
+  font-family: 'Crimson Text', serif !important;
+}
+
+/* Para dedicatoria*/
+.font-cormorant {
+  font-family: 'Cormorant Garamond', serif !important;
+}
+
+/*Para texto con Charm */
+.font-charm {
+  font-family: 'Charm', cursive !important;
+}
+
+/* Blancos como imagen: los celulares que fuerzan el modo oscuro dan vuelta los
+   colores y también los degradados, pero no tocan las imágenes */
+.fondo-blanco {
+  background: url("data:image/webp;base64,UklGRiwAAABXRUJQVlA4TCAAAAAvH8AHAA/Q//73f/4jiAUTyiTn2h/Rf4JJmmo7pgq2Bw==") center / 100% 100% no-repeat;
+}
+.fondo-blanco-70 {
+  background: url("data:image/webp;base64,UklGRi4AAABXRUJQVlA4TCEAAAAvH8AHEA/Q//73/7P9IcSCCWWSc+2P6D/BJE21HVMF2wMA") center / 100% 100% no-repeat;
+}
+.resplandor {
+  background: url("data:image/webp;base64,UklGRiwDAABXRUJQVlA4TB8DAAAvP8APEJkzNET0P8IhQQLbsG3y/0+3nQGQvn0Ahozc/M+/grYNkIOr+7cFDiRJiSQZWTnEFtH9w8/5oA8+/ySiD7ykIvniF334xZE+LO8/iehDL+k5mrALBKe1pLipY03nAEx0KCmhP/9Gz78W1INfGhsw4EYaZo8UL9XVn/ZBtIATO2Hg6U83okxhXSks5BSRjmYlknPZnnkXj9Y8wtyDosy3sEcqLE4YJpALjmkaD9kOM1JK4sXW5j40LV3bzWxh5vNA763dwDoP2AwuB8oM0i27KiYaqf4os/uvAbgKuyM+hDFcOC7fIoEL5ZoRNHQAtAeVq0HmXlHjtTsIfO/UgPWaLAlD80i1ycHscbg1fM+O8Bjao8SmN9h1TFgFWIgrVhgLO8GkBdUaEscQoYYmp2kNWFsRGBNR+aUzeaT4yJvoVpctaME4BuKd4gR1kZGxqxpZs2GfNCH0AMDuuOxXdJxJxvqje1cQgVd/svSw6JTOHiqRmhjfc5FLwVncbJ4CZVEAi+Z7bFxD7uLpw+yslF5pwy0NPG9g6p1p8WIsXp+nffpI7bl3b3UQDF76jhiNLcP8jJ3r65k9j2IblQhU/3dKpwW8LpQ9XNMFUgmaS72LBeVM0fdxNwsOHy3WrJITsdF5PT0x4ggX5RkNYLXe9Ffcnece1e0s69uerpSLlrp3NzPgSmWj4HPMVElKOeJERwzejUfc1ZVXUP1WvOEuHeoyzQ0vScAwXuIKoCc6QSI1HdLZV2wj7jvs8+yqfhRflQdkqqdVcVSgIUxSmYW+oljQ0EED0AZFCCDTqy4SIjr3VH3DAMlVMQruoytxxPCaois2jFDf/R2JOu+xxdMN7iJQLGpCD15Vh2nosEoOUJxc6w4dYVNV53AQ8hdhYOiasGJsrFDxgzC+CE4L0Cvqg0+6qRYI2+vgRucXdVHvkR+nof56xCieYVpggtFxL34JaIP1JezZ3HqBywiVWPQrw3Y+W3NNsFk7NNe07uzDsNmac01b2YfUzkindH7lEyHshEFLvCcSRAJe3mZsYSd5BiDMXL5Nv17Izo03byEaAA==") center / 100% 100% no-repeat;
+}
+.velo-contador {
+  background: url("data:image/webp;base64,UklGRkwAAABXRUJQVlA4TD8AAAAvAMAPELmI6H8oGLSN5GiWP+Nr3zl8cvM/9QSSNmxh3z/BV4X2QuHiQY+gHBzRg76y+QOFwQAFfMXCAIiwEQQA") center / 100% 100% no-repeat;
+}
+.velo-despedida {
+  background: url("data:image/webp;base64,UklGRkgAAABXRUJQVlA4TDsAAAAvAMAPELmI6H9AUdtGkvlDnvmduxDmf+oVpG3A7NibfzcrSgIEQDryIx4AOMDfyPVPhCIIihTS/x8EAQA=") center / 100% 100% no-repeat;
+}
+.brillo-tarjeta {
+  background: url("data:image/webp;base64,UklGRjYAAABXRUJQVlA4TCoAAAAvAMAHELmI6H+ATNom/k332yzM//wLZBPB/G3elAQIgHTkR4cxYPjI+AM=") center / 100% 100% no-repeat;
+}
+.vidrio-reproductor {
+  background: url("data:image/webp;base64,UklGRkQAAABXRUJQVlA4TDgAAAAvH8AHELkWRPQ/QDRtk/+fnh6TM/M//wrSNmAqbf4tXbVpGzBOmXxJFsBxgDdeHRhfg4D53UeBAQ==") center / 100% 100% no-repeat;
+}
